@@ -1,0 +1,6 @@
+filtered_test_dataset.pth
+opus_books_weights/tmodel_00.pt
+mlruns/
+mlruns_old/
+runs/
+__pycache__/
